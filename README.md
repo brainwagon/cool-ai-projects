@@ -36,7 +36,12 @@ models, picks per area) is in `config.yaml`.
 
 ## Scheduled runs
 
-`.github/workflows/weekly.yml` runs Mondays at 14:00 UTC (or on
-demand from the Actions tab).  It needs one repo secret,
-`OPENROUTER_API_KEY` - use a dedicated key with a spending limit.
-A run costs roughly $0.15.
+`.github/workflows/weekly.yml` has no GitHub `schedule` trigger: GitHub's
+scheduled workflows ran 9-14 hours late or were dropped.  Instead a local
+systemd user timer (`cool-ai-digest.timer`) dispatches the workflow via
+`gh workflow run weekly.yml --ref main` on Mondays at 14:00 UTC (6-7am
+Pacific).  `Persistent=true` catches up on the next WSL start if the machine
+was off at the scheduled time.
+
+It needs one repo secret, `OPENROUTER_API_KEY` - use a dedicated key with
+a spending limit.  A run costs roughly $0.15.

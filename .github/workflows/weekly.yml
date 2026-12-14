@@ -1,8 +1,8 @@
 name: Weekly digest
 
 on:
-  schedule:
-    - cron: "0 14 * * 1"   # Mondays 14:00 UTC (6-7am Pacific)
+  # Triggered externally on Mondays at 14:00 UTC by the local systemd user
+  # timer (see README.md), not by GitHub's best-effort `schedule` trigger.
   workflow_dispatch:
 
 permissions:
