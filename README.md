@@ -37,11 +37,10 @@ models, picks per area) is in `config.yaml`.
 ## Scheduled runs
 
 `.github/workflows/weekly.yml` has no GitHub `schedule` trigger: GitHub's
-scheduled workflows ran 9-14 hours late or were dropped.  Instead a local
-systemd user timer (`cool-ai-digest.timer`) dispatches the workflow via
-`gh workflow run weekly.yml --ref main` on Mondays at 14:00 UTC (6-7am
-Pacific).  `Persistent=true` catches up on the next WSL start if the machine
-was off at the scheduled time.
+scheduled workflows ran 9-14 hours late or were dropped.  Instead a local cron
+job dispatches the workflow via `gh workflow run weekly.yml --ref main` on
+Mondays at 06:00 Pacific (14:00 UTC in winter, 13:00 UTC in summer).  Output
+is appended to `~/.local/state/cool-ai-digest/trigger.log`.
 
 It needs one repo secret, `OPENROUTER_API_KEY` - use a dedicated key with
 a spending limit.  A run costs roughly $0.15.

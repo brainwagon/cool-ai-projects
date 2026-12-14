@@ -10,9 +10,9 @@ The pipeline (search → filter → pre-rank → LLM classify → write → publ
 described in `README.md`; everything tunable is in `config.yaml`. State lives in
 `data/digest.db` (SQLite: `stars`, `verdicts`, `featured`).
 
-Scheduling: dispatched externally by a local systemd user timer
-(`cool-ai-digest.timer`) on Mondays 14:00 UTC (6–7am Pacific), which runs
-`gh workflow run weekly.yml --ref main`. The workflow itself has only
+Scheduling: dispatched externally by a local user crontab entry on Mondays at
+06:00 Pacific, which runs `gh workflow run weekly.yml --ref main` (output in
+`~/.local/state/cool-ai-digest/trigger.log`). The workflow itself has only
 `workflow_dispatch` — GitHub's `schedule` trigger was removed 2026-12-14 after
 firing 9–14 hours late every week. One run costs roughly $0.15 of OpenRouter
 credit.
@@ -132,8 +132,8 @@ itself, not about this digest.
 
 ## Open items
 
-- Verify the local systemd timer dispatches on Mon 2026-12-21 14:00 UTC (and
-  catches up on WSL start if the machine was off).
+- Verify the local cron job dispatches on Mon 2026-12-21 06:00 Pacific
+  (`crontab -l`; log in `~/.local/state/cool-ai-digest/trigger.log`).
 - Make a skipped week visible in the Actions list instead of a silent green run.
 - Consider exposing `--force` as a `workflow_dispatch` input.
 - The `max_age_days=2` clause can still allow two issues three days apart if a
