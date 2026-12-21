@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
+<title>Cool AI Projects — December 21, 2026</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead">
+  <a class="home" href="../index.html">Cool AI Projects</a>
+  <h1>Week of December 21, 2026</h1>
+  <p class="tagline">Open-source AI projects worth a look, every week</p>
+  <nav class="toc">
+    <a href="#local-llms">Local LLMs <span>4</span></a><a href="#creative">Creative &amp; Animation <span>1</span></a><a href="#science">Science <span>4</span></a><a href="#robotics">Robotics <span>4</span></a><a href="#games">Games <span>2</span></a>
+  </nav>
+</header>
+<main>
+
+<section id="local-llms">
+  <h2>Local LLMs</h2>
+  
+  
+  <article class="card">
+    
+    <a class="thumb" href="https://github.com/V3sr/chonk.cpp"><img src="https://raw.githubusercontent.com/V3sr/chonk.cpp/main/docs/visuals_v2/card1_v2_multigpu_scaling.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+    
+    <div class="body">
+      <h3><a href="https://github.com/V3sr/chonk.cpp">V3sr/chonk.cpp</a></h3>
+      <p class="blurb">chonk.cpp adds CUDA extensions to llama.cpp for running sparse mixture-of-experts models larger than GPU memory, caching frequently used experts in VRAM and overlapping PCIe transfers with computation. It reports 108 tokens/s decoding a 95B-parameter model on a 24 GB RTX 3090, using speculative decoding with recurrent-state rollback.</p>
+      <p class="meta">
+        <span title="stars">★ 305</span>
+        <span title="estimated stars per week">+305/wk</span>
+        <span>Python</span>
+        <span>MIT</span>
+        <a href="https://news.ycombinator.com/item?id=50956530">HN · 421 pts</a>
+      </p>
+    </div>
+  </article>
+  
+  <article class="card">
+    
+    <div class="body">
+      <h3><a href="https://github.com/kaicianflone/LoomNano">kaicianflone/LoomNano</a></h3>
+      <p class="blurb">LoomNano is a set of three tiny Llama-architecture transformers trained from scratch, one for digit tasks like sorting and adding, two for predicting Sherlock Holmes text character by character, with training scripts and an offline browser demo. The smallest model has 98,112 parameters and switches tasks based on the first character of its prompt, and the 1M model trains in about 44 seconds on one consumer GPU.</p>
+      <p class="meta">
+        <span title="stars">★ 121</span>
+        <span title="estimated stars per week">+121/wk</span>
+        <span>C</span>
+        <span>Apache-2.0</span>
+        <a href="https://news.ycombinator.com/item?id=50922922">HN · 106 pts</a>
+      </p>
+    </div>
+  </article>
+  
+  <article class="card">
+    
+    <a class="thumb" href="https://github.com/jesdga95/basalt"><img src="https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+    
+    <div class="body">
+      <h3><a href="https://github.com/jesdga95/basalt">jesdga95/basalt</a></h3>
+      <p class="blurb">Basalt is a local inference engine for large language models such as Qwen, DeepSeek, Gemma and GLM, serving OpenAI- and Anthropic-compatible APIs on NVIDIA Blackwell GPUs under Linux and Windows. It targets only Blackwell hardware, including the DGX Spark, and keeps mixture-of-experts weights that do not fit in VRAM in system RAM.</p>
+      <p class="meta">
+        <span title="stars">★ 9,038</span>
+        <span title="estimated stars per week">+832/wk</span>
+        <span>C++</span>
+        <span>MIT</span>
+        
+      </p>
+    </div>
+  </article>
+  
+  <article class="card">
+    
+    <a class="thumb" href="https://github.com/yazinsai/localgpt"><img src="https://raw.githubusercontent.com/yazinsai/localgpt/main/docs/images/connect.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+    
+    <div class="body">
+      <h3><a href="https://github.com/yazinsai/localgpt">yazinsai/localgpt</a></h3>
+      <p class="blurb">localGPT is a mobile chat app for iOS and Android that connects to a model server you run on your own computer, such as Ollama, llama.cpp, LM Studio or vLLM. A small gateway pairs the phone by QR code, and the app adds voice calls, file questions, searchable folders and private chats without a hosted service.</p>
+      <p class="meta">
+        <span title="stars">★ 60</span>
+        <span title="estimated stars per week">+60/wk</span>
+        <span>TypeScript</span>
+        <span>MIT</span>
+        <a href="https://news.ycombinator.com/item?id=50914919">HN · 42 pts</a>
+      </p>
+    </div>
+  </article>
+  
+</section>
+
+<section id="creative">
+  <h2>Creative &amp; Animation</h2>
+  
+  
+  <article class="card">
+    
+    <div class="body">
+      <h3><a href="https://github.com/AlibabaResearch/SparkDiffusion">AlibabaResearch/SparkDiffusion</a></h3>
+      <p class="blurb">SparkDiffusion speeds up Wan 2.1 and 2.2 video diffusion models by combining sparse low-rank attention, few-step distillation, and custom operators, with reported speedups above 200×. Its SparkStreamer component turns the 33B MiniMax-H3 into a chunk-by-chunk generator of video with stereo audio, and it can run on a consumer RTX 5090.</p>
+      <p class="meta">
+        <span title="stars">★ 378</span>
+        <span title="estimated stars per week">+378/wk</span>
+        <span>Python</span>
+        <span>Apache-2.0</span>
+        
+      </p>
+    </div>
+  </article>
+  
+</section>
+
+<section id="science">
+  <h2>Science</h2>
+  
+  
+  <article class="card">
+    
+    <a class="thumb" href="https://github.com/MasterZhou1/autoresearch-scaling"><img src="https://raw.githubusercontent.com/MasterZhou1/autoresearch-scaling/main/assets/fig_teaser.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+    
+    <div class="body">
+      <h3><a href="https://github.com/MasterZhou1/autoresearch-scaling">MasterZhou1/autoresearch-scaling</a></h3>
+      <p class="blurb">This repository studies how compute affects coding agents that run automated research, using 1,473 controlled runs on four tasks. It fits three scaling laws along depth, reach, and width, and releases the full transcripts, a trajectory viewer, and scripts that reproduce each fit and audit every claim offline.</p>
+      <p class="meta">
+        <span title="stars">★ 23</span>
+        <span title="estimated stars per week">+23/wk</span>
+        <span>Python</span>
+        <span>MIT</span>
+        
+      </p>
+    </div>
+  </article>
+  
+  <article class="card">
+    
+    <a class="thumb" href="https://github.com/sahibzada-allahyar/Formal-Verification-RSI"><img src="https://raw.githubusercontent.com/sahibzada-allahyar/Formal-Verification-RSI/main/docs/assets/hero.gif" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+    
+    <div class="body">
+      <h3><a href="https://github.com/sahibzada-allahyar/Formal-Verification-RSI">sahibzada-allahyar/Formal-Verification-RSI</a></h3>
+      <p class="blurb">Millennium Harness checks Lean 4 and Dafny solutions and rejects AI-written proofs that cheat, such as ones using `sorry`, hidden axioms, or redefined operators that change a specification&#39;s meaning. In an audit of 4,219 solutions published as verified, it flagged at least 93 fakes, and it also serves as a reward signal for an agent that tunes its own harness.</p>
+      <p class="meta">
+        <span title="stars">★ 2,969</span>
+        <span title="measured stars per week">+19/wk</span>
+        <span>Python</span>
+        <span>MIT</span>
+        
+      </p>
+    </div>
+  </article>
+  
+  <article class="card">
+    
+    <div class="body">
+      <h3><a href="https://github.com/K-Dense-AI/drug-discovery-agent-skills">K-Dense-AI/drug-discovery-agent-skills</a></h3>
+      <p class="blurb">K-Dense-AI/drug-discovery-agent-skills is a bundle of 37 Agent Skills that teaches coding agents to use cheminformatics, docking, molecular dynamics, protein design, and target-discovery tools, including install steps, API calls, and known failure points. It is unusual for covering the full path from disease-to-target resolution through molecule design, synthesis, dose projection, and clinical history, and for chaining skills across a single request.</p>
+      <p class="meta">
+        <span title="stars">★ 99</span>
+        <span title="measured stars per week">+16/wk</span>
+        <span>Python</span>
+        <span>MIT</span>
+        
+      </p>
+    </div>
+  </article>
+  
+  <article class="card">
+    
+    <a class="thumb" href="https://github.com/victoria-lpt/umbra"><img src="https://raw.githubusercontent.com/victoria-lpt/umbra/main/docs/images/ui/result.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+    
+    <div class="body">
+      <h3><a href="https://github.com/victoria-lpt/umbra">victoria-lpt/umbra</a></h3>
+      <p class="blurb">TTV Companion Finder takes the transit times of one Kepler or TESS planet and infers which hidden companion could cause its timing variations, using a neural posterior trained on N-body simulations. It then checks each candidate with an exact N-body refit and labels the result confirmed, ambiguous or poor fit, and it also publishes dated predictions for Kepler-396 to be tested against TESS data in 2027.</p>
+      <p class="meta">
+        <span title="stars">★ 20</span>
+        <span title="estimated stars per week">+6/wk</span>
+        <span>Python</span>
+        <span>MIT</span>
+        
+      </p>
+    </div>
+  </article>
+  
+</section>
+
+<section id="robotics">
+  <h2>Robotics</h2>
+  
+  
+  <article class="card">
+    
+    <a class="thumb" href="https://github.com/inspatio/InSpatio-R2S2R"><img src="https://raw.githubusercontent.com/inspatio/InSpatio-R2S2R/main/docs/assets/teaser.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+    
+    <div class="body">
+      <h3><a href="https://github.com/inspatio/InSpatio-R2S2R">inspatio/InSpatio-R2S2R</a></h3>
+      <p class="blurb">InSpatio-R2S2R is a real-to-sim-to-real pipeline for robot manipulation that reconstructs a workcell in MuJoCo, generates 4,400 simulated demonstrations, and deploys policies on a dual-arm PiPER. Three pick-and-place policies were tested with no real-robot demonstrations of the task, including π0.5, which succeeded in 81 of 88 in-distribution trials.</p>
+      <p class="meta">
+        <span title="stars">★ 351</span>
+        <span title="estimated stars per week">+351/wk</span>
+        <span>Python</span>
+        <span>Apache-2.0</span>
+        
+      </p>
+    </div>
+  </article>
+  
+  <article class="card">
+    
+    <a class="thumb" href="https://github.com/sailab-ai/NablaPO"><img src="https://raw.githubusercontent.com/sailab-ai/NablaPO/main/assets/tasks_grid.gif" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+    
+    <div class="body">
+      <h3><a href="https://github.com/sailab-ai/NablaPO">sailab-ai/NablaPO</a></h3>
+      <p class="blurb">NablaPO is a JAX library for first-order policy optimization that backpropagates returns through an exact differentiable simulator, covering humanoid motion tracking, joystick control, and DeepMind Control tasks. It reports training one policy on all 40 LAFAN1 clips to PPO&#39;s six-hour return in 1.2 minutes on one GPU, and released policies run with NumPy alone.</p>
+      <p class="meta">
+        <span title="stars">★ 75</span>
+        <span title="measured stars per week">+43/wk</span>
+        <span>Python</span>
+        <span>Apache-2.0</span>
+        
+      </p>
+    </div>
+  </article>
+  
+  <article class="card">
+    
+    <a class="thumb" href="https://github.com/MinghaoFu/lewam"><img src="https://raw.githubusercontent.com/MinghaoFu/lewam/main/assets/lewam_teaser.gif" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+    
+    <div class="body">
+      <h3><a href="https://github.com/MinghaoFu/lewam">MinghaoFu/lewam</a></h3>
+      <p class="blurb">LeWAM trains a single JEPA that learns a world model and a control policy together, and it supports goal-conditioned visual planning and behavior cloning on tasks such as Push-T and ToolHang. Planning works by gradient steps through the learned model, which reaches 98.7% success on Push-T and 80.7% on Puzzle.</p>
+      <p class="meta">
+        <span title="stars">★ 407</span>
+        <span title="measured stars per week">+38/wk</span>
+        <span>Python</span>
+        <span>MIT</span>
+        
+      </p>
+    </div>
+  </article>
+  
+  <article class="card">
+    
+    <a class="thumb" href="https://github.com/Gamma-Robot/LocoManiLab"><img src="https://raw.githubusercontent.com/Gamma-Robot/LocoManiLab/main/docs/assets/locomanilab-overview.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+    
+    <div class="body">
+      <h3><a href="https://github.com/Gamma-Robot/LocoManiLab">Gamma-Robot/LocoManiLab</a></h3>
+      <p class="blurb">LocoManiLab is a small Python package for humanoid policy research that handles dataset validation, conversion, training orchestration, evaluation, and deployment, with CPU-only data tools and adapters for models such as ACT, DP, and pi05. It keeps models, simulators, and controllers in separate environments, and it hosts benchmark data and released checkpoints on Hugging Face.</p>
+      <p class="meta">
+        <span title="stars">★ 110</span>
+        <span title="measured stars per week">+35/wk</span>
+        <span>Python</span>
+        <span>MIT</span>
+        
+      </p>
+    </div>
+  </article>
+  
+</section>
+
+<section id="games">
+  <h2>Games</h2>
+  
+  
+  <article class="card">
+    
+    <a class="thumb" href="https://github.com/ehu66666y/gamecue-ai"><img src="https://raw.githubusercontent.com/ehu66666y/gamecue-ai/main/docs/brand/shelter-en.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+    
+    <div class="body">
+      <h3><a href="https://github.com/ehu66666y/gamecue-ai">ehu66666y/gamecue-ai</a></h3>
+      <p class="blurb">GameCue AI is an Apache-2.0 toolkit for Godot, Unity and .NET that runs local models so game characters can interpret player intent from partial observations, with optional review by a stronger model. Its design keeps the host in control of permissions and final actions, and its documentation openly reports error rates, such as 639/704 correct in eight new scenes.</p>
+      <p class="meta">
+        <span title="stars">★ 58</span>
+        <span title="estimated stars per week">+51/wk</span>
+        <span>C#</span>
+        <span>Apache-2.0</span>
+        
+      </p>
+    </div>
+  </article>
+  
+  <article class="card">
+    
+    <a class="thumb" href="https://github.com/Coolnextai/RSIGames-Play"><img src="https://raw.githubusercontent.com/Coolnextai/RSIGames-Play/main/docs/media/rsigames-play-hero.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+    
+    <div class="body">
+      <h3><a href="https://github.com/Coolnextai/RSIGames-Play">Coolnextai/RSIGames-Play</a></h3>
+      <p class="blurb">RSIGames-Play is a framework for game-playing agents that records game receipts, turns failures into conditional rules backed by evidence, and feeds those rules back into the agent&#39;s harness across episodes. The model&#39;s weights stay fixed while the harness improves, and paired runs can switch the learned hints off to measure their effect on the same model.</p>
+      <p class="meta">
+        <span title="stars">★ 46</span>
+        <span title="estimated stars per week">+15/wk</span>
+        <span>Python</span>
+        <span>Apache-2.0</span>
+        
+      </p>
+    </div>
+  </article>
+  
+</section>
+
+</main>
+<footer>
+  Screened 923 repos, classified 152.
+  LLM cost this issue: $0.114.
+  <a href="../index.html">All issues</a>
+</footer>
+</body>
+</html>
